@@ -73,6 +73,68 @@
           <li class="contact-item">
 
             <div class="icon-box">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">LinkedIn</p>
+
+              <a href="https://linkedin.com/in/miladsoleymani" target="_blank" rel="noopener"
+                class="contact-link">miladsoleymani</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="school-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Google Scholar</p>
+
+              <a href="https://scholar.google.com/citations?user=PUq5PtEAAAAJ&hl=en" target="_blank" rel="noopener"
+                class="contact-link">Milad Soleymani</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/>
+              </svg>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">ORCID</p>
+
+              <a href="https://orcid.org/0009-0001-6677-8953" target="_blank" rel="noopener"
+                class="contact-link">0009-0001-6677-8953</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="logo-github"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">GitHub</p>
+
+              <a href="https://github.com/MiladSoleymani" target="_blank" rel="noopener"
+                class="contact-link">MiladSoleymani</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
               <ion-icon name="mail-outline"></ion-icon>
             </div>
 
@@ -82,72 +144,6 @@
               <a href="mailto:miladsoleiimani@gmail.com" class="contact-link">miladsoleiimani@gmail.com</a>
             </div>
 
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <span class="contact-link">Available upon request</span>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Education</p>
-
-              <span>M.Sc. AI &amp; Robotics</span>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Tehran, Iran</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/MiladSoleymani" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://linkedin.com/in/miladsoleymani" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://scholar.google.com/citations?user=PUq5PtEAAAAJ&hl=en" class="social-link">
-              <ion-icon name="school-outline"></ion-icon>
-            </a>
           </li>
 
         </ul>
@@ -186,10 +182,6 @@
             <a href="publications.html" class="navbar-link">Publications</a>
           </li>
 
-          <li class="navbar-item">
-            <a href="contact.html" class="navbar-link">Contact</a>
-          </li>
-
         </ul>
 
       </nav>
@@ -205,7 +197,7 @@
         </header>
 
         <!-- Thread 1 -->
-        <section class="timeline">
+        <section class="timeline" id="nlp">
 
           <div class="title-wrapper">
             <div class="icon-box">
@@ -272,7 +264,7 @@
         </section>
 
         <!-- Thread 2 -->
-        <section class="timeline">
+        <section class="timeline" id="biomed">
 
           <div class="title-wrapper">
             <div class="icon-box">
@@ -283,6 +275,23 @@
           </div>
 
           <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Cross-session intracortical neural decoding (FALCON benchmark)</h4>
+
+              <span>Oct 2026 &mdash; Present</span>
+
+              <p class="timeline-text">
+                Intracortical motor decoders degrade sharply across recording days as neural recordings drift. Working
+                on the FALCON benchmark, I built causal transformer decoders and studied how sharing or regularizing
+                session input layers improves cross-day generalization&mdash;raising human new-day R&sup2; from 0.17
+                to 0.40&ndash;0.43 on local validation splits. With a shared-input ensemble, the decoder reached
+                official held-out R&sup2; scores of 0.545 on human recordings and 0.657 on monkey recordings without
+                using labels from the new recording days.
+              </p>
+
+            </li>
 
             <li class="timeline-item">
 
@@ -355,9 +364,10 @@
                 Medical tasks rarely come with enough labelled data to fine-tune a large pretrained model end to end. I
                 adapt large vision models (Swin, ViT) to specialist medical tasks by training a small subset of their
                 parameters. This cuts the compute needed to reach task performance. The concrete result is an efficient
-                Swin Transformer architecture for cutaneous melanoma detection, now under review.
+                Swin Transformer architecture for cutaneous melanoma detection, published in <em>Intelligence-Based Medicine</em> (2026).
                 <br><br>
-                <em>Manuscript available upon request.</em>
+                <a href="https://doi.org/10.1016/j.ibmed.2026.100484" target="_blank"
+                  style="color: var(--ai-accent-color); text-decoration: none;">[DOI]</a>
               </p>
 
             </li>
