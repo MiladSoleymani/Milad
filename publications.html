@@ -223,7 +223,7 @@
 
                 An instruction that appears inert at inference can still decide where training ends up. Holding the
                 reward strictly blind to language and the input problems fixed, we vary only the language the
-                chain-of-thought instruction asks for. Before training the manipulation barely registers: asking
+                chain-of-thought instruction asks for. Before training the manipulation barely registers. Asking
                 Llama-3.1-8B-Instruct to reason in Persian rather than English moves the Persian share of its reasoning
                 by 2.9 points. After 300 Dr. GRPO steps on 250 Persian grade-school math problems, under a reward that
                 never sees language, the same two instructions have pulled the policy 65 to 99 points apart, an
@@ -253,10 +253,10 @@
                 <br>
 
                 Asked to reason in Persian, most open models reason in English instead. We show that compliance is
-                decided by architecture rather than by the prompt: on 210 paired MathMist problems, a model with a
+                decided by architecture rather than by the prompt. On 210 paired MathMist problems, a model with a
                 dedicated reasoning channel produced Persian chain-of-thought in only 4% of cases, against
                 80&ndash;85% for inline-CoT models, and disabling that thinking channel flipped the same weights to
-                84% (paired McNemar). The result also exposes a measurement hazard for cross-lingual evaluation:
+                84% (paired McNemar). The result also exposes a measurement hazard for cross-lingual evaluation, where
                 English accuracy falls 91% &rarr; 33% as Persian-CoT compliance rises, so an apparently robust model
                 may never have reasoned in Persian at all. We release the evaluation harness (vLLM and API inference,
                 sentence-level language identification, paired significance tests).<br>
@@ -302,7 +302,7 @@
 
                 Melanoma is the deadliest form of skin cancer, and the models that detect it best are the ones hardest
                 to deploy where they are needed. We develop and validate parameter-efficient Swin Transformer adapters
-                for melanoma classification: bottleneck adapters with a down-projection, non-linearity and
+                for melanoma classification using bottleneck adapters with a down-projection, non-linearity and
                 up-projection, training only a small fraction of the model's parameters while keeping the modularity
                 that multi-task clinical settings require. Evaluated with stratified 4-fold cross-validation on
                 established benchmarks, measuring sensitivity, specificity and F1 alongside inference time, memory
@@ -333,8 +333,8 @@
 
                 Classifying motor imagery from scalp EEG is hard enough. It is harder still when the gestures all belong
                 to the same hand. We distinguish three grasp motions (cylindrical, spherical and lumbrical) across
-                two-day training sessions in 15 subjects of a public dataset, using two ensembles &mdash; anomaly
-                detection paired with a fully connected network, and with a convolutional network. The method reaches
+                two-day training sessions in 15 subjects of a public dataset, using two ensembles, pairing anomaly
+                detection with a fully connected network and with a convolutional network. The method reaches
                 over 80% accuracy in 3 subjects and 57% on average across the cohort, supporting the feasibility of
                 decoding fine motor intent from scalp EEG. The work grew out of a 6th-place finish in the 2020
                 International BCI Competition.<br>
@@ -366,7 +366,7 @@
 
               <h4 class="h4 timeline-item-title">EEG projects at KeyLead Health</h4>
 
-              <span>2023 &mdash; 2025</span>
+              <span>2023 &ndash; 2025</span>
 
               <p class="timeline-text">
                 As a data scientist at KeyLead Health I contributed to two EEG projects that resulted in peer-reviewed

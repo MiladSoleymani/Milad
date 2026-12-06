@@ -213,18 +213,18 @@
 
               <h4 class="h4 timeline-item-title">The chain-of-thought instruction as a lever on language drift</h4>
 
-              <span>May 2026 — Present · with Dr. Nava Eslami</span>
+              <span>May 2026 &ndash; Present &middot; with Dr. Nava Eslami</span>
 
               <p class="timeline-text">
                 Reinforcement learning is known to pull non-English reasoning toward English, but always with the
-                reward doing the work. I held the reward strictly blind to language and varied only the instruction:
-                Llama-3.1-8B-Instruct, Dr. GRPO, 300 steps, 250 Persian grade-school math problems, everything else
-                identical across arms. Before training the instruction barely matters: told to reason in English about
+                reward doing the work. I held the reward strictly blind to language and varied only the instruction
+                (Llama-3.1-8B-Instruct, Dr. GRPO, 300 steps, 250 Persian grade-school math problems, everything else
+                identical across arms). Before training the instruction barely matters. Told to reason in English about
                 a Persian problem, the model reasons in Persian anyway (0.762, against 0.791 when asked for Persian).
                 After 300 steps the same two instructions separate the policy by 0.650 to 0.992, an amplification of
                 roughly 22 to 34×.
                 <br><br>
-                Measuring it also turned up two cautions for the area: the character-share metrics prior work relies on
+                Measuring it also turned up two cautions for the area. The character-share metrics prior work relies on
                 certify my Persian arm as clean while 96.7% of its rollouts carry foreign-script intrusions, and two
                 byte-identical runs diverge from the first step, so directions replicate but magnitudes do not.
                 <br><br>
@@ -238,21 +238,21 @@
               <h4 class="h4 timeline-item-title">Reasoning in Persian is optional: a compliance axis for
                 target-language chain-of-thought</h4>
 
-              <span>May 2026 — Present · with Dr. Nava Eslami</span>
+              <span>May 2026 &ndash; Present &middot; with Dr. Nava Eslami</span>
 
               <p class="timeline-text">
                 The inference-time half of the same question. A model asked to think in Persian often thinks in
                 English instead. I found that whether it complies is decided by the model's RL-trained thinking mode,
-                not by the prompt and not by how the reasoning is served: across seven open 8B configurations on 210
+                not by the prompt and not by how the reasoning is served. Across seven open 8B configurations on 210
                 paired MathMist problems, one refused under an identical Persian instruction and produced Persian
                 chain-of-thought in 4% of cases, while the other six complied at 68–85%, among them a second
                 reasoning model with its thinking mode left on. Disabling the thinking mode flipped the same weights
                 from 4% to 84% with no loss in paired accuracy (McNemar p = 1.0). Compliance carries no information
-                about accuracy: the most accurate configuration in the set is the one that refuses, which means a
+                about accuracy. The most accurate configuration in the set is the one that refuses, which means a
                 model can look robust to non-English reasoning while never having reasoned in it at all.
                 <br><br>
-                I built the evaluation harness behind both papers: vLLM and API inference, sentence-level language
-                identification, paired significance tests, and rollout language tracking through training.
+                I built the evaluation harness behind both papers, covering vLLM and API inference, sentence-level
+                language identification, paired significance tests, and rollout language tracking through training.
                 <br><br>
                 <em>Manuscript in preparation, 2026. Code available on request.</em>
               </p>
@@ -280,12 +280,12 @@
 
               <h4 class="h4 timeline-item-title">Cross-session intracortical neural decoding (FALCON benchmark)</h4>
 
-              <span>Oct 2026 &mdash; Present</span>
+              <span>Oct 2026 &ndash; Present</span>
 
               <p class="timeline-text">
                 Intracortical motor decoders degrade sharply across recording days as neural recordings drift. Working
                 on the FALCON benchmark, I built causal transformer decoders and studied how sharing or regularizing
-                session input layers improves cross-day generalization&mdash;raising human new-day R&sup2; from 0.17
+                session input layers improves cross-day generalization, raising human new-day R&sup2; from 0.17
                 to 0.40&ndash;0.43 on local validation splits. With a shared-input ensemble, the decoder reached
                 official held-out R&sup2; scores of 0.545 on human recordings and 0.657 on monkey recordings without
                 using labels from the new recording days.
@@ -297,7 +297,7 @@
 
               <h4 class="h4 timeline-item-title">Language-aligned and parameter-efficient decoding</h4>
 
-              <span>Oct 2025 — Present · with Dr. Nava Eslami</span>
+              <span>Oct 2025 &ndash; Present &middot; with Dr. Nava Eslami</span>
 
               <p class="timeline-text">
                 A brain–computer interface trained on fixed class labels can only ever decode the classes it was shown.
@@ -318,16 +318,16 @@
 
               <h4 class="h4 timeline-item-title">Task-agnostic embeddings and EEG classification</h4>
 
-              <span>Mar 2020 — Jan 2025 · with Dr. Farhad Goodarzy, Dr. Andishe Partovi</span>
+              <span>Mar 2020 &ndash; Jan 2025 &middot; with Dr. Farhad Goodarzy, Dr. Andishe Partovi</span>
 
               <p class="timeline-text">
-                Earlier work on the same problem from the self-supervised side: preprocessing and training pipelines
-                across several public EEG datasets, learning embeddings that transfer across tasks, together with the
-                benchmarking and time–frequency signal processing underneath. As a data scientist at KeyLead Health I
-                contributed to two EEG projects that became peer-reviewed publications (Partovi et al., IEEE NER 2023,
-                Journal of Neural Engineering 2025). My own first paper in this line, a deep learning algorithm for
-                classifying grasp motions from multi-session EEG, came out of a 6th-place finish in the 2020
-                International BCI Competition.
+                Earlier work approached the same problem from the self-supervised side, building preprocessing and
+                training pipelines across several public EEG datasets, learning embeddings that transfer across tasks,
+                together with the benchmarking and time–frequency signal processing underneath. As a data scientist at
+                KeyLead Health I contributed to two EEG projects that became peer-reviewed publications (Partovi et al.,
+                IEEE NER 2023, Journal of Neural Engineering 2025). My own first paper in this line, a deep learning
+                algorithm for classifying grasp motions from multi-session EEG, came out of a 6th-place finish in the
+                2020 International BCI Competition.
                 <br><br>
                 <a href="https://github.com/MiladSoleymani/baseline_models_eeg" target="_blank"
                   class="contact-link">Baseline models</a> ·
@@ -358,7 +358,7 @@
 
               <h4 class="h4 timeline-item-title">PEFT for low-resource vision and language models</h4>
 
-              <span>Jan 2025 — May 2026 · with Dr. Maliheh Sabeti, Dr. Nava Eslami</span>
+              <span>Jan 2025 &ndash; May 2026 &middot; with Dr. Maliheh Sabeti, Dr. Nava Eslami</span>
 
               <p class="timeline-text">
                 Medical tasks rarely come with enough labelled data to fine-tune a large pretrained model end to end. I
@@ -446,15 +446,15 @@
 
               <h4 class="h4 timeline-item-title">LLM agents, retrieval and evaluation</h4>
 
-              <span>2022 — Present · QubitOrbit, ATHLX, RUTILEA</span>
+              <span>2022 &ndash; Present &middot; QubitOrbit, ATHLX, RUTILEA</span>
 
               <p class="timeline-text">
-                Industry work that feeds the research rather than competing with it: typed LLM agents with
+                This industry work feeds the research rather than competing with it, covering typed LLM agents with
                 tool-grounded retrieval in place of unconstrained generation, an event-driven market-intelligence
                 pipeline (embedding, deduplication, online clustering over a vector database) with a multi-agent
                 analyst, and the evaluation harness that picks the prompts and models from measured accuracy and cost
-                rather than intuition. Earlier: generative pipelines for high-resolution industrial image generation
-                (diffusion, VAE, ControlNet) at RUTILEA, and human motion modelling from video at ATHLX.
+                rather than intuition. Earlier work included generative pipelines for high-resolution industrial image
+                generation (diffusion, VAE, ControlNet) at RUTILEA, and human motion modelling from video at ATHLX.
               </p>
 
             </li>
